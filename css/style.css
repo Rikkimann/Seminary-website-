@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #9ec5fe;
+}
+
+header {
+    margin-bottom: 20px;
+
+
+}
+
+nav {
+    border-bottom: 2px solid #ddd;
+}
+
+h1 {
+    color: #8000ff;
+    text-align: center;
+
+}
+section{
+    color: navy;
+    background-color: #d7d7ff;
+}
+button{
+    background-color: plum;
+    color: #86b7fe;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-top: 2px solid #ddd;
+}

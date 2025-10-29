@@ -1,0 +1,63 @@
+/* Lavender background for the home page */
+body {
+    background-color: #d7d7ff;
+    font-family: "Roboto Thin", sans-serif;
+    color: navy;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Image */
+header img {
+    width: 100%;
+    max-height: 100px;
+    object-fit: cover;
+    display: flex;
+}
+/* Header Text */
+    header {
+        text-align: center;
+        font-size: 3em;
+    }
+/* Navigation bar */
+nav {
+    background-color: white;
+    border-bottom: 2px solid navy;
+    padding: 10px 0;
+
+}
+
+nav a {
+    font-family: "Fantasy", cursive;
+    color: navy;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+nav a:hover {
+    color: #d63384;
+}
+
+/* Main content styling */
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
